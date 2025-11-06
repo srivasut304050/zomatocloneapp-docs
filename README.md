@@ -6,9 +6,9 @@ A fully-functional, enterprise-grade food delivery platform built with the lates
 
 ## 🌐 Live Demo
 
-**Production URL:** [https://zomatocloneapp-i853r45m5-srivasus-projects.vercel.app](https://zomatocloneapp-i853r45m5-srivasus-projects.vercel.app)
+**Production URL:** [https://zomatocloneapp-seven.vercel.app/](https://zomatocloneapp-seven.vercel.app/)
 
-![Homepage](./Images/Home.png)
+![Homepage](./images/Home.png)
 
 
 
